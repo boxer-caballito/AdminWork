@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Taller de Administración - Evan Alberto Aguilar Garcia</title>
+	<meta name="description" content="Resumen interactivo de conceptos fundamentales de administración: definiciones, clasificación de empresas, áreas, proceso administrativo, desempeño y destrezas gerenciales." />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="style.css" />
+	<script defer src="script.js"></script>
+</head>
+<body>
+	<!-- Animación / Intro Overlay -->
+	<div id="intro" aria-hidden="true">
+		<div class="intro-content">
+			<h1 class="stroke">Taller de Administración</h1>
+			<h2>Evan Alberto Aguilar Garcia</h2>
+			<p class="intro-sub">Fundamentos • Organización • Gerencia</p>
+			<div class="progress-bar"><span></span></div>
+		</div>
+	</div>
+
+	<!-- Cursor decorativo -->
+	<div id="cursor"></div>
+
+	<header class="main-header" id="top">
+		<nav class="nav" aria-label="Navegación principal">
+			<a class="logo" href="#top">taller de administración<span>360°</span></a>
+			<button id="themeToggle" class="btn-ghost" aria-label="Cambiar tema" title="Cambiar tema"></button>
+			<button id="menuToggle" class="hamburger" aria-label="Menú" aria-expanded="false">
+				<span></span><span></span><span></span>
+			</button>
+			<ul class="nav-links" id="navLinks">
+				<li><a href="#s11">1.1</a></li>
+				<li><a href="#s12">1.2</a></li>
+				<li><a href="#s13">1.3</a></li>
+				<li><a href="#s14">1.4</a></li>
+				<li><a href="#s15">1.5</a></li>
+				<li><a href="#s16">1.6</a></li>
+				<li><a href="#s17">1.7</a></li>
+				<li><a href="#s18">1.8</a></li>
+			</ul>
+		</nav>
+		<div id="readingProgress" aria-hidden="true"><span></span></div>
+		<section class="hero" role="banner">
+			<div class="hero-bg" aria-hidden="true"></div>
+			<div class="hero-content">
+				<h1><span class="grad">Fundamentos de la Administración</span></h1>
+				<p class="lead">Una vista moderna e interactiva de los conceptos esenciales que soportan la gestión eficaz de organizaciones en un entorno dinámico.</p>
+				<a href="#s11" class="btn-primary">Comenzar</a>
+			</div>
+			<div class="scroll-indicator" aria-hidden="true">
+				<span></span>
+			</div>
+		</section>
+	</header>
+
+	<main id="content" class="content" tabindex="-1">
+		<!-- Section Template -->
+		<section id="s11" class="panel" data-title="Definición y objetivo">
+			<div class="panel-inner">
+				<h2>1.1 Definición y objetivo de la Administración</h2>
+				<p><strong>Definición:</strong> La administración es el proceso consciente y sistemático de planear, organizar, dirigir y controlar los recursos (humanos, financieros, materiales, tecnológicos e información) de una organización para alcanzar objetivos definidos con eficiencia (usar óptimamente los recursos) y eficacia (lograr los resultados esperados).</p>
+				<p><strong>Objetivo central:</strong> Generar valor sostenible equilibrando productividad, calidad, innovación, impacto social y bienestar de las personas involucradas.</p>
+				<div class="cards-row">
+					<article class="mini-card">
+						<h3>Enfoque Clave</h3>
+						<p>Coordinar recursos limitados ante necesidades cambiantes.</p>
+					</article>
+					<article class="mini-card">
+						<h3>Resultado</h3>
+						<p>Logro de metas medibles y crecimiento integral.</p>
+					</article>
+					<article class="mini-card">
+						<h3>Balance</h3>
+						<p>Productividad + Ética + Innovación + Personas.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="s12" class="panel" data-title="Empresa y clasificación">
+			<div class="panel-inner">
+				<h2>1.2 Definición de Empresa y su Clasificación</h2>
+				<p><strong>Empresa:</strong> Unidad socioeconómica organizada que combina recursos para producir bienes o servicios que satisfacen necesidades a través de transacciones de intercambio, asumiendo riesgos y buscando un propósito de sostenibilidad y/o beneficio.</p>
+				<div class="grid-2">
+					<div>
+						<h3>Criterios comunes de clasificación</h3>
+						<ul class="styled">
+							<li><strong>Tamaño:</strong> Micro, pequeña, mediana, grande.</li>
+							<li><strong>Propiedad del capital:</strong> Privada, pública, mixta, social.</li>
+							<li><strong>Actividad:</strong> Extractiva, industrial, comercial, servicios.</li>
+							<li><strong>Ámbito geográfico:</strong> Local, regional, nacional, multinacional.</li>
+							<li><strong>Fines:</strong> Con o sin lucro (organizaciones sociales).</li>
+						</ul>
+					</div>
+					<div>
+						<h3>Importancia</h3>
+						<p>Las clasificaciones orientan regulaciones, financiamiento, diseño organizativo, políticas de talento y estrategias competitivas.</p>
+						<div class="tag-cloud" aria-label="Clasificaciones clave">
+							<span>PYME</span><span>Servicios</span><span>Industrial</span><span>Multinacional</span><span>Pública</span><span>Privada</span><span>Innovación</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="s13" class="panel" data-title="Áreas básicas">
+			<div class="panel-inner">
+				<h2>1.3 Áreas Básicas de una Organización</h2>
+				<p>La especialización funcional permite enfoque y profundidad técnica mientras la coordinación inter-áreas asegura fluidez estratégica.</p>
+				<div class="areas-grid">
+					<article class="area-card"><h3>Dirección / Estrategia</h3><p>Define visión, objetivos y posicionamiento competitivo.</p></article>
+					<article class="area-card"><h3>Finanzas</h3><p>Gestiona capital, riesgos, liquidez y creación de valor económico.</p></article>
+					<article class="area-card"><h3>Talento Humano</h3><p>Desarrolla capacidades, cultura y compromiso.</p></article>
+					<article class="area-card"><h3>Operaciones</h3><p>Convierte insumos en productos/servicios eficientes.</p></article>
+					<article class="area-card"><h3>Marketing</h3><p>Conecta oferta con necesidades del mercado.</p></article>
+					<article class="area-card"><h3>Tecnología / Sistemas</h3><p>Habilita procesos digitales y análisis de datos.</p></article>
+					<article class="area-card"><h3>Innovación / I+D</h3><p>Explora mejoras y nuevas propuestas de valor.</p></article>
+					<article class="area-card"><h3>Logística / Supply</h3><p>Optimiza flujo de materiales e información.</p></article>
+					<article class="area-card"><h3>Responsabilidad Social</h3><p>Alinea impacto social y ambiental responsable.</p></article>
+				</div>
+				<p class="note">Nota: La transformación digital difumina límites y fomenta equipos multidisciplinarios.</p>
+			</div>
+		</section>
+
+		<section id="s14" class="panel" data-title="Proceso administrativo">
+			<div class="panel-inner">
+				<h2>1.4 Proceso Administrativo y Administración de Recursos</h2>
+				<p>El proceso administrativo integra etapas cíclicas que retroalimentan decisiones y permiten aprendizaje organizacional continuo.</p>
+				<div class="process-flow">
+					<div class="step"><span>1</span><h3>Planeación</h3><p>Definir rumbo, metas, indicadores, escenarios y riesgos.</p></div>
+					<div class="step"><span>2</span><h3>Organización</h3><p>Estructurar roles, flujos, autoridad y capacidades.</p></div>
+					<div class="step"><span>3</span><h3>Dirección</h3><p>Liderar, motivar, comunicar y coordinar acción.</p></div>
+					<div class="step"><span>4</span><h3>Control</h3><p>Medir brechas, analizar causas y ajustar.</p></div>
+				</div>
+				<h3>Administración integral de recursos</h3>
+				<ul class="pill-list">
+					<li>Humanos: competencias, clima, liderazgo.</li>
+					<li>Financieros: presupuestos, ROI, estructura de capital.</li>
+					<li>Tecnológicos: infraestructura, datos, ciberseguridad.</li>
+					<li>Materiales: inventarios, calidad, mantenimiento.</li>
+					<li>Información: analítica, conocimiento, inteligencia.</li>
+					<li>Tiempo: priorización, secuenciación, cadencia.</li>
+				</ul>
+				<p><strong>Clave:</strong> El control realimenta la planeación e impulsa ciclos de mejora continua (PDCA / Kaizen).</p>
+			</div>
+		</section>
+
+		<section id="s15" class="panel" data-title="Desempeño gerencial">
+			<div class="panel-inner">
+				<h2>1.5 Desempeño Gerencial y Organizacional</h2>
+				<p>El desempeño gerencial refleja la capacidad de un líder para movilizar recursos y personas hacia objetivos estratégicos con adaptabilidad y ética. El desempeño organizacional evalúa resultados globales frente a metas económicas, sociales y de innovación.</p>
+				<div class="kpi-board">
+					<div class="kpi"><h3>KPIs</h3><p>Indicadores alineados a estrategia (OKRs / Balanced Scorecard).</p></div>
+					<div class="kpi"><h3>Agilidad</h3><p>Tiempo de respuesta a cambios externos.</p></div>
+					<div class="kpi"><h3>Engagement</h3><p>Nivel de compromiso y retención de talento.</p></div>
+					<div class="kpi"><h3>Innovación</h3><p>Ritmo de mejoras y lanzamientos.</p></div>
+					<div class="kpi"><h3>Sostenibilidad</h3><p>Impacto ambiental y social gestionado.</p></div>
+					<div class="kpi"><h3>Valor</h3><p>Rentabilidad + creación de capital intelectual.</p></div>
+				</div>
+				<p class="note">Tendencia: Integrar métricas financieras y no financieras para decisiones equilibradas.</p>
+			</div>
+		</section>
+
+		<section id="s16" class="panel" data-title="Tipos de gerentes">
+			<div class="panel-inner">
+				<h2>1.6 Tipos de Gerentes</h2>
+				<p>La clasificación puede hacerse por nivel, enfoque o estilo. No son etiquetas rígidas; un gerente efectivo adapta su rol según contexto.</p>
+				<div class="types-grid">
+					<article class="type-card"><h3>Nivel Superior</h3><p>Define estrategia corporativa y posicionamiento global.</p></article>
+					<article class="type-card"><h3>Medio</h3><p>Traduce estrategia en planes operativos y coordina áreas.</p></article>
+					<article class="type-card"><h3>Operativo / Línea</h3><p>Supervisa ejecución diaria y calidad inmediata.</p></article>
+					<article class="type-card"><h3>Proyecto</h3><p>Gestiona alcance, tiempos, costo y riesgos específicos.</p></article>
+					<article class="type-card"><h3>Innovación</h3><p>Facilita experimentación y adopción tecnológica.</p></article>
+					<article class="type-card"><h3>Producto</h3><p>Equilibra necesidades de cliente, negocio y tecnología.</p></article>
+					<article class="type-card"><h3>Agile / Scrum</h3><p>Elimina obstáculos y promueve mejora continua.</p></article>
+					<article class="type-card"><h3>Transformación</h3><p>Conduce cambios culturales y digitales complejos.</p></article>
+				</div>
+			</div>
+		</section>
+
+		<section id="s17" class="panel" data-title="Destrezas gerenciales">
+			<div class="panel-inner">
+				<h2>1.7 Destrezas Gerenciales</h2>
+				<p>Conjunto dinámico de capacidades que habilitan desempeño sobresaliente en entornos complejos y cambiantes.</p>
+				<div class="skills-wheel" aria-label="Destrezas gerenciales">
+					<div class="skill" data-skill="Liderazgo">Liderazgo</div>
+					<div class="skill" data-skill="Pensamiento Estratégico">Estrategia</div>
+					<div class="skill" data-skill="Comunicación">Comunicación</div>
+					<div class="skill" data-skill="Análisis de Datos">Datos</div>
+					<div class="skill" data-skill="Innovación">Innovación</div>
+					<div class="skill" data-skill="Negociación">Negociación</div>
+					<div class="skill" data-skill="Gestión del Cambio">Cambio</div>
+					<div class="skill" data-skill="Ética">Ética</div>
+					<div class="skill" data-skill="Coaching">Coaching</div>
+					<div class="skill" data-skill="Gestión de Riesgos">Riesgos</div>
+				</div>
+				<div class="skill-info" id="skillInfo" aria-live="polite">
+					<h3 id="skillTitle">Selecciona una destreza</h3>
+					<p id="skillDesc">Interacción: pasa el cursor o toca una destreza para ver una breve descripción.</p>
+				</div>
+				<ul class="styled two-col">
+					<li><strong>Técnicas:</strong> Uso de herramientas, data analytics, metodologías.</li>
+					<li><strong>Humanas:</strong> Empatía, coaching, manejo de conflictos.</li>
+					<li><strong>Conceptuales:</strong> Visión sistémica, pensamiento crítico, síntesis.</li>
+					<li><strong>Digitales:</strong> Transformación, automatización, ciberseguridad básica.</li>
+					<li><strong>Adaptativas:</strong> Resiliencia, aprendizaje continuo, curiosidad.</li>
+				</ul>
+			</div>
+		</section>
+
+		<section id="s18" class="panel" data-title="Laboratorio interactivo">
+			<div class="panel-inner">
+				<h2>1.8 Laboratorio Interactivo</h2>
+				<p>Refuerza el aprendizaje practicando con <strong>flashcards</strong> y un <strong>mini‑quiz</strong>. ¡Pon a prueba tu comprensión de los conceptos!</p>
+
+				<div class="lab-grid">
+					<div class="flashcards-block">
+						<h3>Flashcards de Conceptos</h3>
+						<div class="flashcards-controls">
+							<button class="fc-btn" id="fcPrev" aria-label="Anterior">⟨</button>
+							<button class="fc-btn" id="fcFlip" aria-label="Voltear">↺ Voltear</button>
+							<button class="fc-btn" id="fcNext" aria-label="Siguiente">⟩</button>
+							<button class="fc-btn" id="fcShuffle" aria-label="Mezclar">🔀 Mezclar</button>
+						</div>
+						<div class="flashcard" id="flashcard" role="group" aria-live="polite" tabindex="0">
+							<div class="face front"></div>
+							<div class="face back"></div>
+						</div>
+						<p class="fc-progress"><span id="fcIndex">1</span>/<span id="fcTotal">0</span></p>
+					</div>
+
+					<div class="quiz-block">
+						<h3>Mini‑Quiz</h3>
+						<div id="quizIntro">
+							<p>Contesta preguntas de opción múltiple. Recibirás retroalimentación inmediata.</p>
+							<button id="startQuiz" class="btn-primary small">Iniciar Quiz</button>
+						</div>
+						<div id="quizBox" hidden>
+							<div class="quiz-meta">
+								<span id="quizProgress">Pregunta 1/1</span>
+								<span id="quizScore">Puntaje: 0</span>
+							</div>
+							<h4 id="quizQuestion"></h4>
+							<ul id="quizOptions" class="quiz-options" role="list"></ul>
+							<div class="quiz-actions">
+								<button id="nextQuestion" class="btn-primary small" disabled>Siguiente</button>
+								<button id="restartQuiz" class="btn-secondary small" hidden>Reiniciar</button>
+							</div>
+							<p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+						</div>
+					</div>
+				</div>
+
+				<div class="export-tools">
+					<button id="printPage" class="btn-outline">🖨️ Exportar / Imprimir</button>
+					<button id="collapseAll" class="btn-outline">Contraer tarjetas</button>
+				</div>
+
+				<p class="note">Consejo: Repite hasta recordar sin pistas. Espacia las sesiones para consolidar memoria (práctica distribuida).</p>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<p>Proyecto académico – Taller de Administración – Creado por <strong>Evan Alberto Aguilar Garcia</strong>. &copy; <span id="year"></span></p>
+		<a href="#top" class="to-top" aria-label="Volver arriba">↑</a>
+	</footer>
+
+	<!-- Accesibilidad: salto a contenido -->
+	<a class="skip-link" href="#content">Saltar al contenido</a>
+</body>
+</html>
